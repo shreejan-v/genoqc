@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+results/
+out/
+*.vcf.idx
+*.tbi
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated example assemblies (regenerate: python data/make_example_assembly.py)
+data/example_*.fa
