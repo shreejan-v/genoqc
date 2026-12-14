@@ -95,7 +95,8 @@ across every organism present, and GenoQC says so rather than flagging it.
 
 ## Installation
 
-Python 3.9 or newer. No Biopython, no compiler, no conda channel.
+Python 3.10 or newer. No Biopython, no compiler, no conda channel.
+Tested on Linux, Windows and macOS against 3.10 and 3.12 in CI.
 
 ```bash
 git clone https://github.com/shreejan-v/genoqc.git

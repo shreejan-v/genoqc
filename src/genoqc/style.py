@@ -50,7 +50,7 @@ RC_PARAMS = {
 
 
 def apply_style() -> None:
-    """Install the VariantScope look as the matplotlib default."""
+    """Install the shared suite look as the matplotlib default."""
     plt.rcParams.update(RC_PARAMS)
 
 

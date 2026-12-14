@@ -7,7 +7,7 @@ name = "genoqc"
 version = "0.1.0"
 description = "Assembly quality control for genomes and metagenome-assembled genomes"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Shreejan V" }]
